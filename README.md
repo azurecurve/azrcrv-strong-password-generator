@@ -62,38 +62,42 @@ To install the plugin:
 
 ## Changelog
 
-### [Version 2.0.1](https://github.com/azurecurve/azrcrv-strong-password-generator/releases/v2.0.1)
+### [Version 2.0.2](https://github.com/azurecurve/azrcrv-strong-password-generator/releases/tag/v2.0.2)
+
+* Update UpdateClient.class.php to 2.6.0.
+
+### [Version 2.0.1](https://github.com/azurecurve/azrcrv-strong-password-generator/releases/tag/v2.0.1)
 
 * Update readme.md and remove readme.txt (not required for ClassicPress).
 * Update azurecurve menu.
 
-### [Version 2.0.0](https://github.com/azurecurve/azrcrv-strong-password-generator/releases/v2.0.0)
+### [Version 2.0.0](https://github.com/azurecurve/azrcrv-strong-password-generator/releases/tag/v2.0.0)
 
 * Rewrite as v2 with namespace support.
 * Add htpasswd generator shortcode with bcrypt, MD5-APR1 and SHA-1 encryption support.
 * Add htpasswd settings tab to admin settings page.
 * Add instructions tab to admin settings page.
 
-### [Version 1.0.4](https://github.com/azurecurve/azrcrv-strong-password-generator/releases/v1.0.4)
+### [Version 1.0.4](https://github.com/azurecurve/azrcrv-strong-password-generator/releases/tag/v1.0.4)
 
 * Update plugin header for compatibility with ClassicPress v2.
 
-### [Version 1.0.3](https://github.com/azurecurve/azrcrv-strong-password-generator/releases/v1.0.3)
+### [Version 1.0.3](https://github.com/azurecurve/azrcrv-strong-password-generator/releases/tag/v1.0.3)
 
 * Update plugin header and readme for compatibility with ClassicPress Directory v2.
 * Update Update Manager to version 2.5.0.
 
-### [Version 1.0.2](https://github.com/azurecurve/azrcrv-strong-password-generator/releases/v1.0.2)
+### [Version 1.0.2](https://github.com/azurecurve/azrcrv-strong-password-generator/releases/tag/v1.0.2)
 
 * Update readme file for compatibility with ClassicPress Directory.
 
-### [Version 1.0.1](https://github.com/azurecurve/azrcrv-strong-password-generator/releases/v1.0.1)
+### [Version 1.0.1](https://github.com/azurecurve/azrcrv-strong-password-generator/releases/tag/v1.0.1)
 
 * Update readme files.
 * Update language template.
 * Fix bug with azurecurve menu.
 
-### [Version 1.0.0](https://github.com/azurecurve/azrcrv-strong-password-generator/releases/v1.0.0)
+### [Version 1.0.0](https://github.com/azurecurve/azrcrv-strong-password-generator/releases/tag/v1.0.0)
 
 * Initial release.
 
